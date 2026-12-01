@@ -70,6 +70,7 @@ The repository works as a course catalogue. Earlier homework assignments are sti
 | Express 3️⃣ | `express-homework-03-pug-ejs` | 🔗 Linked | Repository | Express 5 with server-rendered PUG user pages, EJS article pages, responsive CSS, preserved REST CRUD and sessions, 52 automated tests, and a static GitHub Pages preview. |
 | Express 4️⃣ | `express-homework-04-jwt-cookies` | 🔗 Linked | Repository | Express 5 with favicon, Light/Dark preferences via cookies, JWT authentication in HttpOnly cookies, an interactive local dashboard, 100 automated tests, and a read-only GitHub Pages preview. |
 | Express 5️⃣ | `express-homework-05-passport-sessions` | 🔗 Linked | Repository | Express 5 with Passport Local authentication, bcrypt password hashing, express-session, protected routes, PUG/EJS pages, 100 automated tests, and a read-only GitHub Pages preview. |
+| Express 6️⃣ | `express-homework-06-mongodb` | 🔗 Linked | Repository | Express 5 with MongoDB Atlas, the official MongoDB Node.js Driver, server-rendered database articles, Passport Local authentication, graceful shutdown, 171 automated tests, and a static GitHub Pages preview. |
 
 ## Repository Features
 
@@ -121,6 +122,8 @@ The repository works as a course catalogue. Earlier homework assignments are sti
 - jsdom
 - Node.js (`fs/promises`, `process.nextTick`, `setImmediate`, `setTimeout`)
 - Express 5
+- MongoDB Atlas
+- MongoDB Node.js Driver
 - Passport.js (Local Strategy)
 - express-session
 - bcryptjs
@@ -377,6 +380,10 @@ https://andrii-dolzhenko.github.io/express-homework-04-jwt-cookies/
 https://andrii-dolzhenko.github.io/express-homework-05-passport-sessions/
 ```
 
+```text
+https://andrii-dolzhenko.github.io/express-homework-06-mongodb/
+```
+
 ## Learning Goals
 
 This project helps practice:
@@ -440,7 +447,8 @@ This project helps practice:
 - scheduling Node.js callbacks with nextTick, setImmediate, and setTimeout, and distinguishing a simulation from native execution.
 - building a native HTTP server with manual routing, URL-encoded form parsing, response headers, input validation, HTML escaping, and request-size limits.
 
-- implementing local authentication with Passport.js, password hashing with bcrypt, server-side sessions, and protected Express routes.
+- implementing local authentication with Passport.js, password hashing with bcrypt, server-side sessions, and protected Express routes;
+- integrating MongoDB Atlas with Express using the official MongoDB Node.js Driver, environment-based configuration, document retrieval, server-side rendering, and graceful database connection management.
 
 ## Author
 
