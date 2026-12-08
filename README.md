@@ -72,6 +72,7 @@ The repository works as a course catalogue. Earlier homework assignments are sti
 | Express 5️⃣ | `express-homework-05-passport-sessions` | 🔗 Linked | Repository | Express 5 with Passport Local authentication, bcrypt password hashing, express-session, protected routes, PUG/EJS pages, 100 automated tests, and a read-only GitHub Pages preview. |
 | Express 6️⃣ | `express-homework-06-mongodb` | 🔗 Linked | Repository | Express 5 with MongoDB Atlas, the official MongoDB Node.js Driver, server-rendered database articles, Passport Local authentication, graceful shutdown, 171 automated tests, and a static GitHub Pages preview. |
 | Express 7️⃣ | `express-homework-07-mongodb-crud` | 🔗 Linked | Repository | Express 5 with MongoDB Atlas CRUD, dynamic document projection, Passport Local authentication, an interactive database workspace, 387 automated tests, and a static GitHub Pages preview. |
+| Express 8️⃣ | `express-homework-08-mongodb-cursors-aggregation` | 🔗 Linked | Repository | Express 5 with MongoDB Atlas cursor streaming, NDJSON, deterministic pagination, aggregation analytics, an interactive database workspace, 790 automated tests, and a static GitHub Pages preview. |
 
 ## Repository Features
 
@@ -387,6 +388,10 @@ https://andrii-dolzhenko.github.io/express-homework-06-mongodb/
 
 ```text
 https://andrii-dolzhenko.github.io/express-homework-07-mongodb-crud/
+```
+
+```text
+https://andrii-dolzhenko.github.io/express-homework-08-mongodb-cursors-aggregation/
 ```
 
 ## Learning Goals
