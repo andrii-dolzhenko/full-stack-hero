@@ -73,6 +73,7 @@ The repository works as a course catalogue. Earlier homework assignments are sti
 | Express 6️⃣ | `express-homework-06-mongodb` | 🔗 Linked | Repository | Express 5 with MongoDB Atlas, the official MongoDB Node.js Driver, server-rendered database articles, Passport Local authentication, graceful shutdown, 171 automated tests, and a static GitHub Pages preview. |
 | Express 7️⃣ | `express-homework-07-mongodb-crud` | 🔗 Linked | Repository | Express 5 with MongoDB Atlas CRUD, dynamic document projection, Passport Local authentication, an interactive database workspace, 387 automated tests, and a static GitHub Pages preview. |
 | Express 8️⃣ | `express-homework-08-mongodb-cursors-aggregation` | 🔗 Linked | Repository | Express 5 with MongoDB Atlas cursor streaming, NDJSON, deterministic pagination, aggregation analytics, an interactive database workspace, 790 automated tests, and a static GitHub Pages preview. |
+| Express 9️⃣ | `express-homework-09-docker-mongodb` | 🔗 Linked | Repository | Express 5 and MongoDB with Docker Compose, automatic hot reload, persistent volumes, health checks, graceful shutdown, 790 automated tests, and a static GitHub Pages preview. |
 
 ## Repository Features
 
@@ -394,6 +395,10 @@ https://andrii-dolzhenko.github.io/express-homework-07-mongodb-crud/
 https://andrii-dolzhenko.github.io/express-homework-08-mongodb-cursors-aggregation/
 ```
 
+```text
+https://andrii-dolzhenko.github.io/express-homework-09-docker-mongodb/
+```
+
 ## Learning Goals
 
 This project helps practice:
@@ -459,6 +464,8 @@ This project helps practice:
 
 - implementing local authentication with Passport.js, password hashing with bcrypt, server-side sessions, and protected Express routes;
 - integrating MongoDB Atlas with Express using the official MongoDB Node.js Driver, environment-based configuration, document retrieval, server-side rendering, and graceful database connection management.
+
+- containerizing Express and MongoDB with Docker Compose, configuring health checks, bind mounts, persistent volumes, hot reload, graceful shutdown, and automated integration tests.
 
 ## Author
 
