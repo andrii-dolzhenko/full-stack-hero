@@ -74,6 +74,8 @@ The repository works as a course catalogue. Earlier homework assignments are sti
 | Express 7️⃣ | `express-homework-07-mongodb-crud` | 🔗 Linked | Repository | Express 5 with MongoDB Atlas CRUD, dynamic document projection, Passport Local authentication, an interactive database workspace, 387 automated tests, and a static GitHub Pages preview. |
 | Express 8️⃣ | `express-homework-08-mongodb-cursors-aggregation` | 🔗 Linked | Repository | Express 5 with MongoDB Atlas cursor streaming, NDJSON, deterministic pagination, aggregation analytics, an interactive database workspace, 790 automated tests, and a static GitHub Pages preview. |
 | Express 9️⃣ | `express-homework-09-docker-mongodb` | 🔗 Linked | Repository | Express 5 and MongoDB with Docker Compose, automatic hot reload, persistent volumes, health checks, graceful shutdown, 790 automated tests, and a static GitHub Pages preview. |
+| Express 🔟 | `express-homework-10-mongoose` | 🔗 Linked | Repository | Express 5 with Mongoose schemas, validation, indexes, cursor streaming, aggregation, Docker Compose, 865 automated tests, and a static GitHub Pages preview. |
+| Express 10.1 | `express-homework-10.1-mongo-shell` | 🔗 Linked | Repository | Mongo Shell CRUD operations, aggregation pipelines, unique indexes, execution plan comparison, 12 verified requirements, and a responsive static GitHub Pages preview. |
 
 ## Repository Features
 
@@ -397,6 +399,14 @@ https://andrii-dolzhenko.github.io/express-homework-08-mongodb-cursors-aggregati
 
 ```text
 https://andrii-dolzhenko.github.io/express-homework-09-docker-mongodb/
+```
+
+```text
+https://andrii-dolzhenko.github.io/express-homework-10-mongoose/
+```
+
+```text
+https://andrii-dolzhenko.github.io/express-homework-10.1-mongo-shell/
 ```
 
 ## Learning Goals
